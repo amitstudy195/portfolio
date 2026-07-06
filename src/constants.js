@@ -4,7 +4,7 @@ import cssLogo from './assets/tech_logo/css.png';
 // import sassLogo from './assets/tech_logo/sass.png';
 import javascriptLogo from './assets/tech_logo/javascript.png';
 import reactjsLogo from './assets/tech_logo/reactjs.png';
-import angularLogo from './assets/tech_logo/angular.png';
+// import angularLogo from './assets/tech_logo/angular.png';
 import reduxLogo from './assets/tech_logo/redux.png';
 import nextjsLogo from './assets/tech_logo/nextjs.png';
 import tailwindcssLogo from './assets/tech_logo/tailwindcss.png';
@@ -49,10 +49,10 @@ import cmscoreLogo from './assets/work_logo/cmscore.png';
 import techcorpLogo from './assets/work_logo/techcorp.png';
 import taskremLogo from './assets/work_logo/task_rem.png';
 import movieshowLogo from './assets/work_logo/movieshow.png';
-import webverLogo from './assets/work_logo/web_dig.png';
-import cmLogo from './assets/work_logo/cm.png';
-import imagesearchLogo from './assets/work_logo/image_search.png';
-import removebgLogo from './assets/work_logo/remove_bg.png';
+// import webverLogo from './assets/work_logo/web_dig.png';
+// import cmLogo from './assets/work_logo/cm.png';
+// import imagesearchLogo from './assets/work_logo/image_search.png';
+// import removebgLogo from './assets/work_logo/remove_bg.png';
 
 
 export const SkillsInfo = [
@@ -64,7 +64,7 @@ export const SkillsInfo = [
     //   { name: 'SASS', logo: sassLogo },
       { name: 'JavaScript', logo: javascriptLogo },
       { name: 'React JS', logo: reactjsLogo },
-      { name: 'Angular', logo: angularLogo },
+      // { name: 'Angular', logo: angularLogo },
       { name: 'Redux', logo: reduxLogo },
       { name: 'Next JS', logo: nextjsLogo },
       { name: 'Tailwind CSS', logo: tailwindcssLogo },
@@ -116,7 +116,7 @@ export const SkillsInfo = [
     {
       id: 0,
       img: hclGuviLogo,
-      role: "Fullstack Development",
+      role: "Fullstack Development With AI Course",
       company: "HCL GUVI",
       date: "January 2026 - April 2026",
       desc: "To take my web development skills to a professional level, I underwent rigorous full-stack training at HCL GUVI. During this intensive program, I deeply immersed myself in the JavaScript ecosystem, mastering MongoDB, Express.js, React, and Node.js. Beyond just learning theory, I spent hundreds of hours building, debugging, and deploying real-world applications. The experience sharpened my ability to design clean user interfaces with modern styling tools, build secure RESTful APIs, and manage databases efficiently.",

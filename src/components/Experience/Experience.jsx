@@ -59,26 +59,26 @@ const Experience = () => {
                 {/* Role, Company Name, and Date */}
                 <div className="flex flex-col justify-between w-full">
                   <div>
-                    <h3 className="text-xl sm:text-2xl font-semibold text-white">
+                    <h4 className="text-[14px] sm:text-xl font-semibold text-white">
                       {experience.role}
-                    </h3>
-                    <h4 className="text-md sm:text-sm text-gray-300">
-                      {experience.company}
                     </h4>
+                    <h5 className="text-sm sm:text-sm text-gray-300">
+                      {experience.company}
+                    </h5>
                   </div>
                   {/* Date at the bottom */}
-                  <p className="text-sm text-gray-500 mt-2">{experience.date}</p>
+                  <p className="text-[12px] text-gray-500 mt-2">{experience.date}</p>
                 </div>
               </div>
 
-              <p className="mt-4 text-gray-400">{experience.desc}</p>
+              <p className="mt-4 text-[10px] text-gray-400">{experience.desc}</p>
               <div className="mt-4">
-                <h5 className="font-medium text-white">Skills:</h5>
+                <h5 className="font-medium text-[12px] text-white">Skills:</h5>
                 <ul className="flex flex-wrap mt-2">
                   {experience.skills.map((skill, index) => (
                     <li
                       key={index}
-                      className="bg-[#8245ec] text-gray-300 px-4 py-1 text-xs sm:text-sm rounded-lg mr-2 mb-2 border border-gray-400"
+                      className="bg-[#8245ec] text-gray-300 px-4 py-1 text-[8px] sm:text-sm rounded-lg mr-2 mb-2 border border-gray-400"
                     >
                       {skill}
                     </li>
