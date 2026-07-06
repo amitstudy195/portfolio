@@ -1,0 +1,10 @@
+const t = require('./node_modules/react-typing-effect');
+console.log('typing type', typeof t);
+console.log('typing keys', Object.keys(t));
+console.log('typing default type', typeof t.default);
+console.log('typing default is function', typeof t.default === 'function');
+const p = require('./node_modules/react-parallax-tilt');
+console.log('tilt type', typeof p);
+console.log('tilt keys', Object.keys(p));
+console.log('tilt default type', typeof p.default);
+console.log('tilt default is function', typeof p.default === 'function');
