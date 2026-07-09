@@ -54,6 +54,8 @@ import movieshowLogo from './assets/work_logo/movieshow.png';
 // import imagesearchLogo from './assets/work_logo/image_search.png';
 // import removebgLogo from './assets/work_logo/remove_bg.png';
 
+// Certificate Section Logo's
+import guvicertificateLogo from './assets/certificate_logo/GuviCertification.png'
 
 export const SkillsInfo = [
   {
@@ -117,7 +119,7 @@ export const SkillsInfo = [
       id: 0,
       img: hclGuviLogo,
       role: "Fullstack Development With AI Course",
-      company: "HCL GUVI",
+      company: "HCL GUVI Geek Network Pvt Ltd |",
       date: "January 2026 - April 2026",
       desc: "To take my web development skills to a professional level, I underwent rigorous full-stack training at HCL GUVI. During this intensive program, I deeply immersed myself in the JavaScript ecosystem, mastering MongoDB, Express.js, React, and Node.js. Beyond just learning theory, I spent hundreds of hours building, debugging, and deploying real-world applications. The experience sharpened my ability to design clean user interfaces with modern styling tools, build secure RESTful APIs, and manage databases efficiently.",
       skills: [
@@ -241,6 +243,101 @@ export const SkillsInfo = [
       github: "https://github.com/amitstudy195/Movie-Show-frontend",
       webapp: "https://movie-show-nu.vercel.app/",
     },
+    // {
+    //   id: 4,
+    //   title: "Task Reminder Chrome Extension Tool",
+    //   description:
+    //     "A productivity-boosting Chrome extension designed to help users manage and remember their daily tasks. Built using JavaScript, it offers a simple interface with reminders and task notifications to keep users on track.",
+    //   image: taskremLogo,
+    //   tags: ["JavaScript", "Chrome Extension", "HTML", "CSS"],
+    //   github: "https://github.com/codingmastr/Task-Reminder-Tool",
+    //   webapp: "chrome://extensions/?id=kngheeibjnnidhfoomkpnbeghackheci",
+    // },
+    // {
+    //   id: 5,
+    //   title: "Webverse Digital",
+    //   description:
+    //     "The official website for Webverse Digital, a creative digital marketing agency. Built using HTML, CSS, and JavaScript, it features visually appealing animations and a clean design to showcase the agency's services.",
+    //   image: webverLogo,
+    //   tags: ["HTML", "CSS", "JavaScript", "Framer Motion"],
+    //   github: "https://github.com/codingmastr/Webverse-Digital",
+    //   webapp: "https://webversedigital.com/",
+    // },
+    // {
+    //   id: 6,
+    //   title: "Coding Master",
+    //   description:
+    //     "An ed-tech platform where users can access tech and coding-related blogs, notes, interview questions, e-books, and premium content with payment integration. Built with full-stack technologies for a seamless learning experience.",
+    //   image: cmLogo,
+    //   tags: ["React JS", "Node.js", "MongoDB", "Express", "Payment Integration"],
+    //   github: "https://codingmasterweb.in/",
+    //   webapp: "https://codingmasterweb.in/",
+    // },
+    // {
+    //   id: 7,
+    //   title: "Image Search App",
+    //   description:
+    //     "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
+    //   image: imagesearchLogo,
+    //   tags: ["React JS", "API", "Search Feature", "CSS", "Javascript"],
+    //   github: "https://github.com/codingmastr/Image-Search-App",
+    //   webapp: "https://imagsearch.netlify.app/",
+    // },
+    // {
+    //   id: 8,
+    //   title: "Image Background Remover",
+    //   description:
+    //     "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
+    //   image: removebgLogo,
+    //   tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
+    //   github: "https://github.com/codingmastr/Image-Background-Remover",
+    //   webapp: "https://removeyourbg.netlify.app/",
+    // },
+  ];  
+
+  export const certificate = [
+    {
+      id: 0,
+      title: "Full Stack Web Development with AI Tools",
+      company: "HCL GUVI Geek Network Pvt Ltd |" ,
+      date:"January 2026 - April 2026",
+      description:
+        "To take my web development skills to a professional level, I underwent rigorous full-stack training at HCL GUVI. During this intensive program, I deeply immersed myself in the JavaScript ecosystem, mastering MongoDB, Express.js, React, and Node.js. Beyond just learning theory, I spent hundreds of hours building, debugging, and deploying real-world applications. The experience sharpened my ability to design clean user interfaces with modern styling tools, build secure RESTful APIs, and manage databases efficiently.",
+      image: guvicertificateLogo,
+      tags: ["HTML", "CSS", "JavaScript", "React JS", "REDUX", "API", "Node.JS", "ExpressJS", "MongoDB", "JWT"],
+      // github: "https://github.com/amitstudy195/omnisupport_frontend",
+      webapp: "https://www.zenclass.in/certificateDownload/4CUl12nfgBqSwD7z",
+    },
+    // {
+    //   id: 1,
+    //   title: "Content Management System (CMS) - Admin Panel",
+    //   description:
+    //     "Developed an admin panel for managing website content such as pages, banners, and media assets.        Content editors can create, update, and publish content through the CMS interface.The system communicates with backend services via REST APIs to ensure real-time content updates across the website.",
+    //   image: cmscoreLogo,
+    //   tags: ["HTML", "CSS", "JavaScript","React JS", "Node.js", "Express", "MongoDB" ],
+    //   github: "https://github.com/amitstudy195/cms_frontend",
+    //   webapp: "https://cmscore.netlify.app/",
+    // },
+    // {
+    //   id: 2,
+    //   title: "Learning Management System (LMS) - Corporate Training Platform",
+    //   description:
+    //     "Developed a corporate learning management system used by employees to access training courses,track learning progress, and complete assessments. Managers can monitor team progress and course completion rates through dashboards. The system integrates with backend services using REST APIs to fetch course content, user progress, and certification data.",
+    //   image: techcorpLogo,
+    //   tags: [ "HTML", "CSS", "JavaScript","React JS","Node.js", "Express", "MongoDB" ],
+    //   github: "https://github.com/amitstudy195/cms_frontend",
+    //   webapp: "https://techcorp-seven.vercel.app/",
+    // },
+    // {
+    //   id: 3,
+    //   title: "Movie Show Ticket Booking App",
+    //   description:
+    //     "Developed a full-stack web application that allows users to browse currently running and upcoming movies, view showtimes, and seamlessly book tickets. Implemented user authentication, dynamic seat selection with real-time availability updates, and a responsive dashboard for managing bookings.",
+    //   image: movieshowLogo,
+    //   tags: ["HTML", "CSS", "JavaScript","React JS","Node.js", "Express", "MongoDB" ],
+    //   github: "https://github.com/amitstudy195/Movie-Show-frontend",
+    //   webapp: "https://movie-show-nu.vercel.app/",
+    // },
     // {
     //   id: 4,
     //   title: "Task Reminder Chrome Extension Tool",
